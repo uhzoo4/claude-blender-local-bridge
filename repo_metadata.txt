@@ -1,0 +1,16 @@
+# Suggested GitHub Repo Metadata
+
+Repo Name:
+claude-blender-local-bridge
+
+Description:
+Lightweight local Claude ↔ Blender MCP bridge built for stability and low-overhead workflows.
+
+Suggested Topics:
+blender
+claude
+mcp
+python
+automation
+creative-tools
+local-ai
